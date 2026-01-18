@@ -1,0 +1,15 @@
+D:\Project\.Test\review\bin\Debug\review.exe.config
+D:\Project\.Test\review\bin\Debug\review.exe
+D:\Project\.Test\review\bin\Debug\review.pdb
+D:\Project\.Test\review\obj\Debug\review.csproj.AssemblyReference.cache
+D:\Project\.Test\review\obj\Debug\MainWindow.g.cs
+D:\Project\.Test\review\obj\Debug\App.g.cs
+D:\Project\.Test\review\obj\Debug\review_MarkupCompile.cache
+D:\Project\.Test\review\obj\Debug\review_MarkupCompile.lref
+D:\Project\.Test\review\obj\Debug\MainWindow.baml
+D:\Project\.Test\review\obj\Debug\review.g.resources
+D:\Project\.Test\review\obj\Debug\review.Properties.Resources.resources
+D:\Project\.Test\review\obj\Debug\review.csproj.GenerateResource.cache
+D:\Project\.Test\review\obj\Debug\review.csproj.CoreCompileInputs.cache
+D:\Project\.Test\review\obj\Debug\review.exe
+D:\Project\.Test\review\obj\Debug\review.pdb
